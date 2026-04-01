@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MAVIC Papelería Creativa</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff;
+  color: #333;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(135deg, #ffb6c1, #ffc0cb);
+  padding: 25px;
+  text-align: center;
+}
+header h1 {
+  margin: 0;
+  color: white;
+}
+
+/* NAV */
+nav {
+  display: flex;
+  justify-content: center;
+  background: #ffe4e9;
+  padding: 12px;
+}
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #d63384;
+  font-weight: bold;
+  transition: 0.3s;
+}
+nav a:hover {
+  color: #a61e5c;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(to right, #ffe4e9, #fff);
+}
+.hero h2 {
+  font-size: 2.5em;
+  color: #d63384;
+}
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: #d63384;
+  color: white;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.btn:hover {
+  background: #a61e5c;
+  transform: scale(1.05);
+}
+
+/* SECCIONES */
+.section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+/* PRODUCTOS */
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+.card {
+  border: none;
+  border-radius: 15px;
+  padding: 25px;
+  background: #fff;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+.card h3 {
+  color: #d63384;
+}
+
+/* CONTACTO */
+.contact-btn {
+  display: inline-block;
+  margin: 10px;
+  padding: 10px 20px;
+  border-radius: 20px;
+  text-decoration: none;
+  color: white;
+}
+.whatsapp {
+  background: #25D366;
+}
+.instagram {
+  background: #E1306C;
+}
+
+/* FOOTER */
+footer {
+  background: #ffc0cb;
+  text-align: center;
+  padding: 15px;
+  color: white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>MAVIC PAPELERÍA CREATIVA</h1>
+</header>
+
+<nav>
+  <a href="#">Inicio</a>
+  <a href="#productos">Productos</a>
+  <a href="#personalizados">Personalizados</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<section class="hero">
+  <h2>Diseños únicos para tus ideas</h2>
+  <p>Creaciones personalizadas con amor en cada detalle 💖</p>
+  <a href="#productos" class="btn">Ver productos</a>
+</section>
+
+<section id="productos" class="section">
+  <h2>Productos</h2>
+  <div class="products">
+    <div class="card">
+      <h3>Cuadernos</h3>
+      <p>Diseños personalizados únicos</p>
+    </div>
+    <div class="card">
+      <h3>Agendas</h3>
+      <p>Organizá tu día con estilo</p>
+    </div>
+    <div class="card">
+      <h3>Tarjetas</h3>
+      <p>Para cada ocasión especial</p>
+    </div>
+  </div>
+</section>
+
+<section id="personalizados" class="section">
+  <h2>Diseños Personalizados</h2>
+  <p>Contanos tu idea y la hacemos realidad 💖</p>
+</section>
+
+<section id="contacto" class="section">
+  <h2>Contacto</h2>
+  <a href="https://wa.me/549XXXXXXXXX" class="contact-btn whatsapp">WhatsApp</a>
+  <a href="https://instagram.com/mavicpapeleria" class="contact-btn instagram">Instagram</a>
+</section>
+
+<footer>
+  <p>© 2026 MAVIC Papelería Creativa</p>
+</footer>
+
+</body>
+</html>
